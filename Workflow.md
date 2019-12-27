@@ -1,14 +1,14 @@
 # Workflow
 To add modifications to the code follow the usual git workflow. That is:
-* Pull the master branch to your local computer.
+* Clone the master branch to your local computer.
 * Create and checkout a new branch to make the intended modifications (for instance named x branch).
 * Test the modifications.
 * Merge master into x branch.
-* Test.
+* Check everything is ok in x branch.
 * Merge x branch into master.
+* Fetch master branch to check if anybody else has done any changes in the meantime. Merge with master if necessary. (Fetch + merge = pull).
 * Push master branch.
 * Delete x branch.
-* If needed, push branches different than master temporarily.
 
 If in doubt, follow this tutorials:
 * [Git for beginners](https://www.youtube.com/watch?v=ugN-IYV1NTM)
