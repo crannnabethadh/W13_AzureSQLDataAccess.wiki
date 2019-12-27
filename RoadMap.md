@@ -8,3 +8,4 @@
 * Add functionality to Windows Forms UI to Register Users.
 * Create API functions as needed by ClickyCrates SPDVI 2020.
 * Document classes and methods.
+* Error and exception handling.
